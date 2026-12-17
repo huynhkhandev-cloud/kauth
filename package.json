@@ -1,0 +1,19 @@
+{
+  "name": "k-sso-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "bash ./dev.sh",
+    "dev:api": "npm --prefix api run start:dev",
+    "dev:app": "npm --prefix app run dev",
+    "dev:mail": "npm --prefix api run worker:mail",
+    "build": "npm --prefix api run build && npm --prefix app run build",
+    "deploy": "bash ./deploy.sh all",
+    "deploy:web": "bash ./deploy.sh web",
+    "deploy:api": "bash ./deploy.sh api",
+    "deploy:status": "bash ./deploy.sh status",
+    "deploy:logs": "bash ./deploy.sh logs",
+    "deploy:migrate": "bash ./deploy.sh migrate",
+    "deploy:rollback": "bash ./deploy.sh rollback",
+    "deploy:setup-ssh": "bash ./deploy.sh setup-ssh"
+  }
+}

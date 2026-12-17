@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+.deploy.env
+.deploy.env.local
+*.log
+/tmp/
+.env
+.env.*
+!.env.example
+.secrets/
+dist/
+*.tsbuildinfo
