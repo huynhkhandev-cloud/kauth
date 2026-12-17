@@ -1,0 +1,31 @@
+# Tài khoản KWork (K-SSO)
+
+> Nền tảng Đăng nhập Một lần (Single Sign-On / SSO), xác thực OpenID Connect 1.0, OAuth 2.1, Passkey / WebAuthn, bảo mật 2 lớp (2FA), Tổ chức đa tenant (Enterprise SSO & SCIM v2) và MCP Server OAuth 2.1 của KWork.
+
+## Trang công khai chính thức (Canonical Public URLs)
+
+- Trang chủ (Home): https://auth.kwork.io.vn/
+- Tính năng (Features): https://auth.kwork.io.vn/features
+- Bảng giá & Quota (Pricing): https://auth.kwork.io.vn/pricing
+- Hướng dẫn tích hợp OIDC (OIDC Guide): https://auth.kwork.io.vn/guides/oidc
+- Hướng dẫn MAU & Hạn mức (Quotas Guide): https://auth.kwork.io.vn/guides/quotas
+- Chính sách mua hàng (Purchase Policy): https://auth.kwork.io.vn/policies/purchase
+- Chính sách hoàn tiền (Refund Policy): https://auth.kwork.io.vn/policies/refunds
+- Chính sách ví & rút tiền (Wallet Policy): https://auth.kwork.io.vn/policies/wallet
+- Liên hệ hỗ trợ (Contact): https://auth.kwork.io.vn/contact
+- Đăng nhập (Sign in): https://auth.kwork.io.vn/login
+- Sitemap XML: https://auth.kwork.io.vn/sitemap.xml
+
+## Điểm cuối giao thức mở (Protocol Discovery)
+
+- OIDC Discovery: https://auth.kwork.io.vn/oidc/.well-known/openid-configuration
+- MCP Protected Resource Metadata (RFC 9728): https://auth.kwork.io.vn/.well-known/oauth-protected-resource
+- MCP OAuth 2.1 Authorization Server (RFC 8414): https://auth.kwork.io.vn/.well-known/oauth-authorization-server/mcp/oauth
+
+## Tính năng cốt lõi (Core Capabilities)
+
+- **Single Sign-On (SSO) chuẩn OpenID Connect 1.0 & OAuth 2.1**: Authorization Code + PKCE (S256), ký RS256 JWKS, cấp phát và thu hồi token chuẩn mực cho ứng dụng cá nhân, tổ chức và nội bộ.
+- **Bảo mật đa lớp (Passkey / WebAuthn & TOTP 2FA)**: Sinh trắc học Touch ID, Face ID, khóa bảo mật FIDO2/USB, ứng dụng tạo mã 6 số TOTP, liên kết Google Sign-In tường minh và mã khôi phục dự phòng một lần.
+- **Tổ chức đa tenant, Enterprise SSO & SCIM v2**: Quản lý tổ chức riêng biệt, phân quyền 6 vai trò tổ chức, xác minh tên miền DNS TXT, kết nối IdP doanh nghiệp (OIDC/SAML), đồng bộ danh bạ SCIM 2.0 và nhật ký kiểm toán tổ chức.
+- **Gói dịch vụ, Hạn mức & Ví trả trước VND**: Minh bạch theo VND (Free, Pro, Business, Enterprise), mua thêm quota add-on linh hoạt, thanh toán VietQR SePay và ví trả trước có sổ cái kế toán kép.
+- **MCP Server tích hợp OAuth 2.1 & DCR (RFC 7591)**: Kết nối trực tiếp Codex CLI, Claude Code, Cursor, VS Code và Antigravity bằng OAuth 2.1 hoặc Personal MCP Token.

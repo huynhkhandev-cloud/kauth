@@ -1,0 +1,36 @@
+{
+  "name": "Tài khoản KWork (K-SSO) — Hệ thống Đăng nhập Một lần & Quản trị Danh tính",
+  "short_name": "KWork SSO",
+  "description": "Nền tảng Đăng nhập Một lần (Single Sign-On), xác thực OpenID Connect 1.0, OAuth 2.1, Passkey/WebAuthn, bảo mật 2 lớp 2FA và MCP Server cho tổ chức KWork.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#09090b",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
