@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1104" height="292" viewBox="0 0 1104 292" role="img" aria-labelledby="title desc">
+  <title id="title">K-SSO API · KWork</title>
+  <desc id="desc">One identity connects a web application, a command-line tool and an organization portal. A green signal travels from the fingerprint to each application.</desc>
+  <defs>
+    <linearGradient id="back" x2="1" y2=".25" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101d26"/><stop offset=".62" stop-color="#102c31"/><stop offset="1" stop-color="#0d222a"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#3b987d" stop-opacity=".34"/><stop offset="1" stop-color="#2f847c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="chip" x2="1" y2="1"><stop stop-color="#25544e"/><stop offset="1" stop-color="#122f32"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#759e94" opacity=".34"/></pattern>
+    <clipPath id="frame"><rect width="1104" height="292" rx="20"/></clipPath>
+    <g id="traces" fill="none" stroke-linecap="round">
+      <path d="M783 121 H829 C864 121 867 57 909 57 H961"/>
+      <path d="M783 146 H961"/>
+      <path d="M783 171 H829 C864 171 867 235 909 235 H961"/>
+    </g>
+    <style>
+      .pulse { stroke-dasharray: 13 250; animation: signal 5.4s linear infinite; }
+      @keyframes signal { from { stroke-dashoffset: 13; } to { stroke-dashoffset: -250; } }
+      @media (prefers-reduced-motion: reduce) { .pulse { animation: none; stroke-dashoffset: -65; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1104" height="292" fill="url(#back)"/>
+    <path d="M480 0 H1104 V292 H414 Z" fill="url(#grid)"/>
+    <ellipse cx="729" cy="145" rx="259" ry="178" fill="url(#glow)"/>
+    <g transform="translate(53 43)">
+      <rect width="32" height="32" rx="8" fill="#acedd0"/>
+      <path d="M8 8 h4 v8 l8-8 h5 l-10 10 10 9 h-5 l-8-8 v8 h-4z" fill="#12382e" transform="translate(1 -1) scale(.93)"/>
+      <text x="44" y="24" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" fill="#dff4eb">KWork</text>
+    </g>
+    <text x="48" y="173" fill="#f4faf7" font-size="85" letter-spacing="-4" font-family="Arial, Helvetica, sans-serif" font-weight="700">K-SSO API</text>
+    <text x="54" y="224" fill="#b3d0c9" font-size="21" font-family="Arial, Helvetica, sans-serif">Identity and single sign-on</text>
+    <g stroke="#4d837a" stroke-width="2"><use href="#traces"/></g>
+    <g stroke="#9af2c9" stroke-width="3" class="pulse"><use href="#traces"/></g>
+    <g fill="none" stroke="#558d7e" stroke-width="1">
+      <rect x="652" y="72" width="146" height="146" rx="36" opacity=".46"/>
+      <rect x="658" y="78" width="134" height="134" rx="31" opacity=".44"/>
+    </g>
+    <rect x="665" y="85" width="120" height="120" rx="26" fill="url(#chip)" stroke="#93d5b6" stroke-width="1.6"/>
+    <!-- Curved ridges form a single fingerprint at the source of all three paths. -->
+    <g transform="translate(688 107)" fill="none" stroke="#aeefca" stroke-width="3.2" stroke-linecap="round">
+      <path d="M5 27 C13 6 34 1 50 8 C62 13 68 22 70 34"/>
+      <path d="M3 44 C2 24 16 12 33 11 C53 9 64 24 64 42 C65 51 67 55 70 59"/>
+      <path d="M8 58 C12 49 7 41 11 32 C16 18 30 15 41 18 C53 21 59 30 58 45 C58 57 61 63 65 67"/>
+      <path d="M14 65 C21 54 14 43 19 33 C24 23 35 21 43 25 C50 29 53 36 51 46 C50 60 54 68 58 73"/>
+      <path d="M21 69 C29 55 20 44 25 35 C29 28 37 28 42 33 C47 38 44 46 44 53 C44 62 47 70 50 74"/>
+      <path d="M29 73 C35 59 28 47 31 38 C32 35 36 34 38 38 C40 43 36 50 38 60 C38 65 40 71 42 75"/>
+    </g>
+    <g fill="#19363a" stroke="#649989" stroke-width="1.3">
+      <rect x="961" y="34" width="49" height="46" rx="12"/>
+      <rect x="961" y="123" width="49" height="46" rx="12"/>
+      <rect x="961" y="212" width="49" height="46" rx="12"/>
+    </g>
+    <g fill="none" stroke="#d7f7df" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+      <rect x="974" y="48" width="23" height="17" rx="2.2"/><path d="M975 53h21 M979 50.5h1"/>
+      <path d="m976 140 6 6-6 6 m9-1h9"/>
+      <path d="M973 243h25 M977 242v-17h15v17 m-11-12h1 m5 0h1 m-7 4h1 m5 0h1 m-5 8v-4h3v4"/>
+    </g>
+  </g>
+</svg>
