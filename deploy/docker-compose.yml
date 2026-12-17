@@ -1,0 +1,33 @@
+# K-SSO on the shared VM. No host ports: the existing cloudflared reaches ksso-api
+# over its own network. .env and secrets/ exist only on the VM, next to this file.
+name: ksso-prod
+
+x-app: &app
+  image: ksso:latest
+  restart: unless-stopped
+  env_file: .env
+  volumes: [./secrets:/run/ksso-secrets:ro]
+  logging:
+    driver: json-file
+    options: { max-size: 10m, max-file: "3" }
+
+services:
+  ksso-api:
+    <<: *app
+    environment:
+      NODE_OPTIONS: --max-old-space-size=256
+    networks: [default, tunnel]
+    mem_limit: 400m
+
+  ksso-mail:
+    <<: *app
+    command: ["node", "dist/mail/worker.main.js"]
+    environment:
+      NODE_OPTIONS: --max-old-space-size=128
+    mem_limit: 200m
+
+networks:
+  default: {}
+  tunnel:
+    external: true
+    name: ${TUNNEL_NETWORK:-kynguyenrong_edge}
