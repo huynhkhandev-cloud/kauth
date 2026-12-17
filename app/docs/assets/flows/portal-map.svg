@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="482" viewBox="0 0 800 482" role="img" aria-labelledby="title desc">
+<title id="title">Where do I go after sign-in?</title><desc id="desc">A full session opens the personal portal. Organization membership opens team workspaces. Internal permissions unlock the operations console.</desc>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#657d7b" stroke-width="1.7"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Menlo,Consolas,monospace}</style>
+<rect width="800" height="482" rx="16" fill="#f6f6ee"/>
+<path d="M30 31h22m-22 5h14m-14 5h7" stroke="#227455" stroke-width="3" stroke-linecap="round"/>
+<text x="62" y="40" font-size="13" font-weight="700" fill="#162d31" class="mono" text-anchor="start">KWORK  /  PORTAL</text>
+<text x="770" y="40" font-size="13" font-weight="600" fill="#40585d" class="mono" text-anchor="end">NAVIGATION</text>
+<path d="M30 58H770" stroke="#cad1c7"/>
+<text x="30" y="104" font-size="36" font-weight="700" fill="#162d31" class="" text-anchor="start">Where do I go after sign-in?</text>
+<text x="30" y="137" font-size="17" font-weight="400" fill="#40585d" class="" text-anchor="start">Choose a workspace according to the task and the access on your session.</text>
+<style>@media(prefers-reduced-motion:no-preference){.signal{animation:signal 3s ease-in-out infinite}}@keyframes signal{0%,100%{opacity:.28}50%{opacity:1}}</style>
+<g class="node"><rect x="30" y="263" width="260" height="76" rx="11" fill="#e1f4eb" stroke="#b6c6be"/><rect x="31" y="282" width="4" height="38" rx="2" fill="#20664f"/>
+<text x="48" y="294" font-size="20" font-weight="700" fill="#162d31" class="" text-anchor="start">Portal session</text>
+<text x="48" y="319" font-size="16" font-weight="400" fill="#40585d" class="" text-anchor="start">Signed in to K-SSO</text>
+</g>
+<path d="M290 301H330" stroke="#657d7b" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<path d="M330 301V204H371" stroke="#657d7b" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<path d="M330 301V300H371" stroke="#657d7b" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<path d="M330 301V396H371" stroke="#657d7b" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<circle class="signal" cx="330" cy="301" r="5" fill="#227455"/>
+<g class="node"><rect x="374" y="166" width="396" height="76" rx="11" fill="#ffffff" stroke="#b6c6be"/><rect x="375" y="185" width="4" height="38" rx="2" fill="#162d31"/>
+<text x="392" y="197" font-size="20" font-weight="700" fill="#162d31" class="" text-anchor="start">Personal  ·  /account</text>
+<text x="392" y="222" font-size="16" font-weight="400" fill="#40585d" class="" text-anchor="start">Profile, security, apps and wallet</text>
+</g>
+<g class="node"><rect x="374" y="262" width="396" height="76" rx="11" fill="#ffffff" stroke="#b6c6be"/><rect x="375" y="281" width="4" height="38" rx="2" fill="#162d31"/>
+<text x="392" y="293" font-size="20" font-weight="700" fill="#162d31" class="" text-anchor="start">Organization  ·  /orgs</text>
+<text x="392" y="318" font-size="16" font-weight="400" fill="#40585d" class="" text-anchor="start">Members, SSO, provisioning and billing</text>
+</g>
+<g class="node"><rect x="374" y="358" width="396" height="76" rx="11" fill="#ffffff" stroke="#b6c6be"/><rect x="375" y="377" width="4" height="38" rx="2" fill="#162d31"/>
+<text x="392" y="389" font-size="20" font-weight="700" fill="#162d31" class="" text-anchor="start">Internal  ·  /internal</text>
+<text x="392" y="414" font-size="16" font-weight="400" fill="#40585d" class="" text-anchor="start">User support, finance and integrations</text>
+</g>
+<text x="30" y="461" font-size="15" font-weight="400" fill="#40585d" class="" text-anchor="start">Recovery sessions open the factor replacement screen.</text>
+</svg>

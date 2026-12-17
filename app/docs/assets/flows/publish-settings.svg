@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="534" viewBox="0 0 800 534" role="img" aria-labelledby="title desc">
+<title id="title">Publish support contact details</title><desc id="desc">Save a draft, verify email and phone and record evidence, publish the version, then inspect the public contact page. Changes to contact details require renewed verification.</desc>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#657d7b" stroke-width="1.7"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Menlo,Consolas,monospace}</style>
+<rect width="800" height="534" rx="16" fill="#f6f6ee"/>
+<path d="M30 31h22m-22 5h14m-14 5h7" stroke="#227455" stroke-width="3" stroke-linecap="round"/>
+<text x="62" y="40" font-size="13" font-weight="700" fill="#162d31" class="mono" text-anchor="start">KWORK  /  PORTAL</text>
+<text x="770" y="40" font-size="13" font-weight="600" fill="#40585d" class="mono" text-anchor="end">OPERATIONS</text>
+<path d="M30 58H770" stroke="#cad1c7"/>
+<text x="30" y="104" font-size="36" font-weight="700" fill="#162d31" class="" text-anchor="start">Publish support contact details</text>
+<text x="30" y="137" font-size="17" font-weight="400" fill="#40585d" class="" text-anchor="start">A draft has its own version and verification state before it can go live.</text>
+<g class="node"><rect x="30" y="158" width="365" height="67" rx="11" fill="#ffffff" stroke="#b6c6be"/><rect x="31" y="177" width="4" height="29" rx="2" fill="#162d31"/>
+<text x="48" y="189" font-size="20" font-weight="700" fill="#162d31" class="" text-anchor="start">Save a draft</text>
+<text x="48" y="214" font-size="16" font-weight="400" fill="#40585d" class="" text-anchor="start">Edit contact and business details.</text>
+</g>
+<path d="M210 225v21" stroke="#657d7b" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<g class="node"><rect x="30" y="249" width="365" height="67" rx="11" fill="#ffffff" stroke="#b6c6be"/><rect x="31" y="268" width="4" height="29" rx="2" fill="#162d31"/>
+<text x="48" y="280" font-size="20" font-weight="700" fill="#162d31" class="" text-anchor="start">Verify both channels</text>
+<text x="48" y="305" font-size="16" font-weight="400" fill="#40585d" class="" text-anchor="start">Record evidence for email and phone.</text>
+</g>
+<path d="M210 316v21" stroke="#657d7b" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<g class="node"><rect x="30" y="340" width="365" height="67" rx="11" fill="#ffffff" stroke="#b6c6be"/><rect x="31" y="359" width="4" height="29" rx="2" fill="#162d31"/>
+<text x="48" y="371" font-size="20" font-weight="700" fill="#162d31" class="" text-anchor="start">Publish the version</text>
+<text x="48" y="396" font-size="16" font-weight="400" fill="#40585d" class="" text-anchor="start">Confirm the reviewed draft.</text>
+</g>
+<path d="M210 407v21" stroke="#657d7b" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<g class="node"><rect x="30" y="431" width="365" height="67" rx="11" fill="#e1f4eb" stroke="#b6c6be"/><rect x="31" y="450" width="4" height="29" rx="2" fill="#20664f"/>
+<text x="48" y="462" font-size="20" font-weight="700" fill="#162d31" class="" text-anchor="start">Open the contact page</text>
+<text x="48" y="487" font-size="16" font-weight="400" fill="#40585d" class="" text-anchor="start">Check the public details and hours.</text>
+</g>
+<g class="node"><rect x="442" y="249" width="328" height="88" rx="11" fill="#fff0d7" stroke="#b6c6be"/><rect x="443" y="268" width="4" height="50" rx="2" fill="#845513"/>
+<text x="460" y="280" font-size="20" font-weight="700" fill="#162d31" class="" text-anchor="start">Changed email or phone?</text>
+<text x="460" y="305" font-size="16" font-weight="400" fill="#40585d" class="" text-anchor="start">Record fresh verification for the</text>
+<text x="460" y="326" font-size="16" font-weight="400" fill="#40585d" class="" text-anchor="start">updated channel before publishing.</text>
+</g>
+<g class="node"><rect x="442" y="431" width="328" height="86" rx="11" fill="#e5edfb" stroke="#b6c6be"/><rect x="443" y="450" width="4" height="48" rx="2" fill="#335c90"/>
+<text x="460" y="462" font-size="20" font-weight="700" fill="#162d31" class="" text-anchor="start">Need an earlier version?</text>
+<text x="460" y="487" font-size="16" font-weight="400" fill="#40585d" class="" text-anchor="start">Use the version history and review</text>
+<text x="460" y="508" font-size="16" font-weight="400" fill="#40585d" class="" text-anchor="start">the rollback confirmation.</text>
+</g>
+<path d="M395 282h44" stroke="#657d7b" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#tip)" stroke-dasharray="4 5"/>
+<path d="M395 465h44" stroke="#657d7b" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#tip)" stroke-dasharray="4 5"/>
+</svg>
